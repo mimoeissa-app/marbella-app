@@ -1,0 +1,57 @@
+name: Update version json
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - marbella-version.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: version-json
+  cancel-in-progress: false
+
+jobs:
+  version-json:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Rebuild marbella-version.json from the newest APK
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          best=""
+          bestn=-1
+          for f in marbella-v1.0-vc*.apk; do
+            n=$(printf '%s' "$f" | sed -nE 's/^marbella-v1\.0-vc([0-9]+)\.apk$/\1/p')
+            [ -n "$n" ] || continue
+            if [ "$n" -gt "$bestn" ]; then bestn=$n; best=$f; fi
+          done
+          if [ -z "$best" ]; then
+            echo "No marbella APK in the repo root, nothing to do."
+            exit 0
+          fi
+          echo "Newest APK: $best (vc$bestn)"
+          size=$(stat -c%s "$best")
+          url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/${best}"
+          if [ -f marbella-notes.txt ]; then
+            notes=$(cat marbella-notes.txt)
+          else
+            notes="إصدار جديد vc${bestn}"
+          fi
+          jq -n --argjson vc "$bestn" --arg url "$url" --argjson size "$size" --arg notes "$notes" '{vc: $vc, url: $url, size: $size, notes: $notes}' > marbella-version.json.new
+          mv marbella-version.json.new marbella-version.json
+          if git ls-files --error-unmatch marbella-version.json >/dev/null 2>&1 && git diff --quiet -- marbella-version.json; then
+            echo "already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add marbella-version.json
+          git commit -m "Update marbella-version.json to vc${bestn}"
+          git push
