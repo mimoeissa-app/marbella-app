@@ -7,7 +7,7 @@
   "vc": 4,
   "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc4.apk",
   "size": 1073701,
-  "md5": "2ae703e88a2b9a7793674679bbe5429e",
-  "sha256": "c47014582f90af1297c3eee94b89cd0cfa195c5e23281f5695d49f646a90dcc5",
-  "notes": "vc4: رقم واتساب الباركود خانة لوحده في الإعدادات (201000742920) + ترويسة الفاتورة من غير موبايل الشركة"
+  "md5": "65c1d29679ea22e39255fc6e95ba5fa6",
+  "sha256": "ae123028ce6df9ce787c52ce8e9b1de4b95a15c9241d6bb8673ae516640f2487",
+  "notes": "vc4: الباركود بياخد موبايل الشركة وبيتغير معاه، وخانة اختيارية تغيّره + ترويسة الفاتورة من غير موبايل الشركة"
 }
