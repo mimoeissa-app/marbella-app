@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "1.0",
-  "name": "marbella-vc4.apk",
-  "vc": 4,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc4.apk",
+  "name": "marbella-vc5.apk",
+  "vc": 5,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc5.apk",
   "size": 1073701,
-  "md5": "65c1d29679ea22e39255fc6e95ba5fa6",
-  "sha256": "ae123028ce6df9ce787c52ce8e9b1de4b95a15c9241d6bb8673ae516640f2487",
-  "notes": "vc4: الباركود بياخد موبايل الشركة وبيتغير معاه، وخانة اختيارية تغيّره + ترويسة الفاتورة من غير موبايل الشركة"
+  "md5": "d9bdda456248b76865090d1d7278f361",
+  "sha256": "e74b9ed5019350338f8520e75f6585ee20019900669aee732729af21ef616ff6",
+  "notes": "vc5: الباركود بيطلع مطبوع على الطابعة الحرارية 58 و80 مم جوه منطقة الطباعة وبحجم يتقرأ، وموبايل المندوب بيطلع في سطر المندوب لما يكون متسجل في الإعدادات"
 }
