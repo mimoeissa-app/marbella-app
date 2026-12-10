@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "1.0",
-  "name": "marbella-vc4.apk",
-  "vc": 4,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc4.apk",
+  "name": "marbella-vc5.apk",
+  "vc": 5,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc5.apk",
   "size": 1073701,
-  "md5": "cead46348e71d52421da3676a334f924",
-  "sha256": "8784e592d18a3e412f501c053e268cfbf1d6174cd771647e86f2a1324e36bced",
-  "notes": "vc4: أثر الفاتورة التجريبية مش في الطباعة ولا الصور"
+  "md5": "8d66f25df3f5ba465eecf59f4253ac1d",
+  "sha256": "1db9f09f2e48275e9da1f26b4b5e52f8a3fb17c6b1b25e59ccc2d9e38c330ac1",
+  "notes": "vc5: رقم واتساب الباركود خانة لوحده في الإعدادات (201000742920) + ترويسة الفاتورة من غير موبايل الشركة"
 }
