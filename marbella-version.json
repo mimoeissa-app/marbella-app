@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 3,
+  "versionCode": 4,
   "versionName": "1.0",
-  "name": "marbella-vc3.apk",
-  "vc": 3,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc3.apk",
+  "name": "marbella-vc4.apk",
+  "vc": 4,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc4.apk",
   "size": 1073701,
-  "md5": "c8992b727683158abf06c1ff0f6c16c3",
-  "sha256": "1350197225679659a93a8423f37a214cb96f182e708bd99349d78b5d078efe1e",
-  "notes": "vc3: الفاتورة التجريبية بمجموع كل قسم تحت سطوره"
+  "md5": "cead46348e71d52421da3676a334f924",
+  "sha256": "8784e592d18a3e412f501c053e268cfbf1d6174cd771647e86f2a1324e36bced",
+  "notes": "vc4: أثر الفاتورة التجريبية مش في الطباعة ولا الصور"
 }
