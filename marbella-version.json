@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 6,
+  "versionCode": 7,
   "versionName": "1.0",
-  "name": "marbella-vc6.apk",
-  "vc": 6,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc6.apk",
+  "name": "marbella-vc7.apk",
+  "vc": 7,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc7.apk",
   "size": 1077797,
-  "md5": "c2f8ac28be1ad1951ca6b02fb8bb6a5f",
-  "sha256": "84658e3709f4de746dc792024038fa9bf8cb480731dcf402542bcba5533f8b0f",
-  "notes": "vc6: إضافة عميل جديد من جوه شاشة الفاتورة على طول (Enter بيحفظ والمؤشر بيرجع لخانة الصنف)، إدارة التصنيفات من مكان واحد (+ فرع لكل تصنيف، تعديل الاسم، وحذف بيقول جواه إيه قبل ما يتأكد)، وسطر «آخر تحديث للدليل» بقى بيتحسب من رقم البناء وتاريخه"
+  "md5": "70c03830a336d13dedfb842168aa4160",
+  "sha256": "afe32d51980929c2022333654a76c6471bcf360f911fe07bbb3d680c577cb0cf",
+  "notes": "vc7: شاشة أول تشغيل جديدة — لوجو الشركة واسمها، والاسم والموبايل إجباري (مفيش تخطي)، وزرار «إلغاء» أحمر، وبعد الحفظ تختار «تفعيل» أو «تجربة ٣ أيام»؛ التطبيق بيتقفل مستني كود التفعيل وبعد دقيقتين بيظهر «تجربة ٣ أيام» على شاشة القفل؛ وأول تشغيل نضيف بيفتح على الأصناف والمخزون بس لحد ما يضيف أي حاجة"
 }
