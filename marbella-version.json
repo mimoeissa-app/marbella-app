@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "1.0",
-  "name": "marbella-vc8.apk",
-  "vc": 8,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc8.apk",
+  "name": "marbella-vc9.apk",
+  "vc": 9,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc9.apk",
   "size": 1081893,
-  "md5": "3f3fe12289945b2cd020e80dfba040af",
-  "sha256": "4fd518ba0e6ffcfda672e1b4545580841cf5535a0776b9240923f239ba905202",
-  "notes": "vc8: شاشة أول تشغيل جديدة — لوجو الشركة واسمها، والاسم والموبايل إجباري (مفيش تخطي)، وزرار «إلغاء» أحمر، وبعد الحفظ تختار «تفعيل» أو «تجربة ٣ أيام»؛ التطبيق بيتقفل مستني كود التفعيل وبعد دقيقتين بيظهر «تجربة ٣ أيام» على شاشة القفل؛ وأول تشغيل نضيف بيفتح على الأصناف والمخزون بس لحد ما يضيف أي حاجة"
+  "md5": "c0213906cf347ba787123fd5f7fb4ec4",
+  "sha256": "0653425ad1a00eae7dbc88c9202b124d4f5745518a40f4c4526a5a660c906868",
+  "notes": "vc9: التصنيفات والأصناف بتيجي مع التطبيق — 5 تصنيفات و40 صنف من بياناته الحقيقية، من غير عملاء ولا فواتير ولا حركات؛ وأول تشغيل بقى فيه شاشة الترحيب والاسم والموبايل الإجباري، وتفعيل أو تجربة ٣ أيام، و«تجربة ٣ أيام» على شاشة القفل بعد دقيقتين"
 }
