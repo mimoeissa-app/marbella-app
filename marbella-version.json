@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 9,
+  "versionCode": 10,
   "versionName": "1.0",
-  "name": "marbella-vc9.apk",
-  "vc": 9,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc9.apk",
+  "name": "marbella-vc10.apk",
+  "vc": 10,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc10.apk",
   "size": 1081893,
-  "md5": "c0213906cf347ba787123fd5f7fb4ec4",
-  "sha256": "0653425ad1a00eae7dbc88c9202b124d4f5745518a40f4c4526a5a660c906868",
-  "notes": "vc9: التصنيفات والأصناف بتيجي مع التطبيق — 5 تصنيفات و40 صنف من بياناته الحقيقية، من غير عملاء ولا فواتير ولا حركات؛ وأول تشغيل بقى فيه شاشة الترحيب والاسم والموبايل الإجباري، وتفعيل أو تجربة ٣ أيام، و«تجربة ٣ أيام» على شاشة القفل بعد دقيقتين"
+  "md5": "a908a806cfa82179784b32a704d278dc",
+  "sha256": "ff1eb0c016b42a2625ea56b6960c76c88fd69637883a5b8b8ea1d6ee74e14b89",
+  "notes": "vc10: قفل بالبصمة أو الوش على فتح التطبيق (بصمة أو وش من برومبت أندرويد، والكود السري بديل)، شغال افتراضيًا وممكن يتوقف من الإعدادات؛ ومعاه كل اللي في vc9: التصنيفات والأصناف بتيجي مع التطبيق، وشاشة أول تشغيل، و«تجربة ٣ أيام» على شاشة القفل بعد دقيقتين"
 }
