@@ -1,13 +1,13 @@
 {
   "app": "marbella",
   "package": "com.marbella.sales",
-  "versionCode": 10,
+  "versionCode": 11,
   "versionName": "1.0",
-  "name": "marbella-vc10.apk",
-  "vc": 10,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc10.apk",
+  "name": "marbella-vc11.apk",
+  "vc": 11,
+  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc11.apk",
   "size": 1081893,
-  "md5": "a908a806cfa82179784b32a704d278dc",
-  "sha256": "ff1eb0c016b42a2625ea56b6960c76c88fd69637883a5b8b8ea1d6ee74e14b89",
-  "notes": "vc10: قفل بالبصمة أو الوش على فتح التطبيق (بصمة أو وش من برومبت أندرويد، والكود السري بديل)، شغال افتراضيًا وممكن يتوقف من الإعدادات؛ ومعاه كل اللي في vc9: التصنيفات والأصناف بتيجي مع التطبيق، وشاشة أول تشغيل، و«تجربة ٣ أيام» على شاشة القفل بعد دقيقتين"
+  "md5": "675b86b7c358c3d7484a54d2e34e33c5",
+  "sha256": "6d422e75cdc6328c1e79bd39708a1acde6d7860ce8fe5c30b6e762f0198cf26e",
+  "notes": "vc11: في الفاتورة التجريبية بقى ينفع تضيف عميل جديد وتسجّله من نفس الشاشة — زرار «+ عميل جديد» بيفتح اسم وموبايل وعنوان و«حفظ واختيار العميل»، والعميل بيتسجل ويتختار، والفاتورة التجريبية بتتحفظ بيه؛ ومعاها كل اللي في vc10: قفل بالبصمة أو الوش، والتصنيفات والأصناف مع التطبيق، وشاشة أول تشغيل، وتجربة ٣ أيام على شاشة القفل"
 }
