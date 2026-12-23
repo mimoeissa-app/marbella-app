@@ -1,6 +1,7 @@
 {
- "vc": 26,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc26.apk",
- "size": 1073725,
- "notes": "مسلسل الأصناف جوه مربع في الفواتير والتقارير"
+ "vc": 27,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc27.apk",
+ "size": 1077821,
+ "sha256": "c07c1c4129b85471d6baa307016ebccd76d7ec1e6183af4927b67386290c4815",
+ "notes": "الخزنة والمطابقة + تحذير فرق التقفيل + ٣ خانات مصروفات + مسودة تلقائية"
 }
