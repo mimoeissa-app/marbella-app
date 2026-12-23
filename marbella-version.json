@@ -1,13 +1,6 @@
 {
-  "app": "marbella",
-  "package": "com.marbella.sales",
-  "versionCode": 15,
-  "versionName": "1.4",
-  "name": "marbella-vc15.apk",
-  "vc": 15,
-  "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc15.apk",
-  "size": 1053221,
-  "md5": "c5a23724cf63761d5a8e18e49e6318ef",
-  "sha256": "7220adfc3eb9f27e97cd2d504f0316b3ad7c980b1d8efec7af8e1a6f986878a5",
-  "notes": "vc15: زر «+ عميل جديد» جوه الفاتورة بيفتح صفحة عميل جديدة كاملة ويحفظه ويرجع للفاتورة والعميل متختار — تعديل الصنف مبقاش يغيّر سعر التكلفة — موبايل المندوب بيفضل محفوظ وظاهر على الفاتورة — حفظ الإعدادات مبيأثرش على باقي الخانات. ومعاها كل اللي في vc14 وvc13"
+ "vc": 22,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc22.apk",
+ "size": 1073725,
+ "notes": "تحقيق الشهر وهدف اليوم التلقائي من إذن الاستلام + ترتيب الرئيسية"
 }
