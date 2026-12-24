@@ -1,7 +1,7 @@
 {
- "vc": 29,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc29.apk",
+ "vc": 30,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc30.apk",
  "size": 1081917,
- "sha256": "27213c79d11c33ec4fc6c2a6583cede269f0a5e0dc5bce99027c8020c993e398",
- "notes": "الفواتير التجريبية بتحجز من الرصيد + التحويل بيستبدل إذن اليوم + الخزنة والمطابقة + ٣ خانات مصروفات"
+ "sha256": "cae62b3e7d324433568571f31436497a3473488b97280849dd9f2c444a9e6a0c",
+ "notes": "الفاتورة التجريبية بتتحفظ دايمًا (تنبيه بدل المنع) + حجز الكميات من الرصيد + النقل بيستبدل إذن اليوم"
 }
