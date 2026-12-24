@@ -1,7 +1,7 @@
 {
- "vc": 33,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc33.apk",
- "size": 1086013,
- "sha256": "720a83ed43f25a96642bd097199719d6b5a45d100460c070ab9534d7bff0f8a8",
- "notes": "الخزنة يومية وبتتصفّر مع التوريد + تعديل/حذف التوريد + تفصيل التسليمات في تقرير انهارده + زرار الخزنة في الرئيسية"
+ "vc": 34,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc34.apk",
+ "size": 1090109,
+ "sha256": "f6ec4fc9d89dc8c4ad0fc909a2bc05f9717fa7e22bf9d7c007f6ebbab3956715",
+ "notes": "كاش الفواتير «قيد التسليم» مش في رصيد الخزنة + تاريخ التوريد + سجل التوريد اليومي + تنبيه الصبح بالتوريد"
 }
