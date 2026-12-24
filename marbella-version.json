@@ -1,7 +1,7 @@
 {
- "vc": 32,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc32.apk",
+ "vc": 33,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc33.apk",
  "size": 1086013,
- "sha256": "9806d6afb4a6b9797080e557faca1668771f17a57dbf8698bc75103e7a8b9a2e",
- "notes": "هدف اليوم = قيمة إذن الاستلام + إجماليات الفاتورة التجريبية زي الحقيقية + حفظ الإذن التجريبي بيستبدل إذن النهارده"
+ "sha256": "720a83ed43f25a96642bd097199719d6b5a45d100460c070ab9534d7bff0f8a8",
+ "notes": "الخزنة يومية وبتتصفّر مع التوريد + تعديل/حذف التوريد + تفصيل التسليمات في تقرير انهارده + زرار الخزنة في الرئيسية"
 }
