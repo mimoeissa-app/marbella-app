@@ -1,7 +1,7 @@
 {
- "vc": 27,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc27.apk",
- "size": 1077821,
- "sha256": "c07c1c4129b85471d6baa307016ebccd76d7ec1e6183af4927b67386290c4815",
- "notes": "الخزنة والمطابقة + تحذير فرق التقفيل + ٣ خانات مصروفات + مسودة تلقائية"
+ "vc": 28,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc28.apk",
+ "size": 1081917,
+ "sha256": "e49602b6f12a60f48213e61460444a4c03911d46ffc5e8dd82176cdd51ea0549",
+ "notes": "نقل كميات الفواتير التجريبية على إذن اليوم نفسه + الخزنة والمطابقة + تحذير فرق التقفيل + ٣ خانات مصروفات"
 }
