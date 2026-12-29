@@ -1,7 +1,7 @@
 {
- "vc": 36,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc36.apk",
+ "vc": 37,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc37.apk",
  "size": 1094205,
- "sha256": "d96669c242407f147e5f53a3ac61af9c7dae2107facb5f3a971cd9e3ad67fb24",
- "notes": "نسخة الفاتورة التجريبية للعميل — صورة من غير رقم TRL"
+ "sha256": "dd3caf29c0d2f7a0b2aa512a2262ccc1d3e3e932eb7d03a9925b954a6327ecd3",
+ "notes": "إرسال نسخة الفاتورة التجريبية للعميل من قايمة الفواتير التجريبية"
 }
