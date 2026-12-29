@@ -1,7 +1,7 @@
 {
- "vc": 35,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc35.apk",
- "size": 1090109,
- "sha256": "13b5b9d05500522595816147a875de4a9aaf9177ac5a5f56b25b9c8b699c174d",
- "notes": "سجل التوريد بيتحسب من رصيد آخر اليوم + كاش قيد التسليم مش في الخزنة + تاريخ التوريد + تنبيه الصبح"
+ "vc": 36,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc36.apk",
+ "size": 1094205,
+ "sha256": "d96669c242407f147e5f53a3ac61af9c7dae2107facb5f3a971cd9e3ad67fb24",
+ "notes": "نسخة الفاتورة التجريبية للعميل — صورة من غير رقم TRL"
 }
