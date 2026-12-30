@@ -1,7 +1,7 @@
 {
- "vc": 38,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc38.apk",
+ "vc": 39,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc39.apk",
  "size": 1094205,
- "sha256": "8ecb3cd62b0fbbffebfe3e4b6c9d4873d8ddc82476b6d041de49ee8e9e9df482",
- "notes": "إجمالي الحلويات وإجمالي المكرونيلا فوق في تبويب الفواتير التجريبية"
+ "sha256": "dc5a6fa4775dc4a8232d8f4f7f5f1cd6c3586ee8f412ac7a0a7699d44c4f8aad",
+ "notes": "الرئيسية: 5 تايلز فوق + إخفاء تنبيه الأسعار لليوم + شيل كارت النواقص + اسم العميل يفتح ملفه"
 }
