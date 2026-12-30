@@ -1,7 +1,7 @@
 {
- "vc": 37,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc37.apk",
+ "vc": 38,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc38.apk",
  "size": 1094205,
- "sha256": "dd3caf29c0d2f7a0b2aa512a2262ccc1d3e3e932eb7d03a9925b954a6327ecd3",
- "notes": "إرسال نسخة الفاتورة التجريبية للعميل من قايمة الفواتير التجريبية"
+ "sha256": "8ecb3cd62b0fbbffebfe3e4b6c9d4873d8ddc82476b6d041de49ee8e9e9df482",
+ "notes": "إجمالي الحلويات وإجمالي المكرونيلا فوق في تبويب الفواتير التجريبية"
 }
