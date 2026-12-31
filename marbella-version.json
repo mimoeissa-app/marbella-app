@@ -1,7 +1,7 @@
 {
- "vc": 45,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc45.apk",
+ "vc": 46,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc46.apk",
  "size": 1114823,
- "sha256": "fc22fb550ba1fa602c9cc5a0103fdbaa90b8d121ac854155903681501852b1d3",
- "notes": "vc45: إصلاح عطل تصدير ملف التطبيق (DEV_CODE) + الفتح بالوجه/البصمة بقى بيقول سبب الفشل لو حصل + إذن البصمة في المانيفست."
+ "sha256": "27a14b2d91ab389019428d217442eea571e8e31b593f0e7fd1ee823a19aed576",
+ "notes": "vc46: الفتح بالبصمة/الوجه — النداء التلقائي بقى بعد ما الشاشة تستقر (كان بيرجع 10 اتلغى)، محاولة إعادة واحدة، وزرار «فتح بقفل الموبايل» للوش، وتشخيص بيبان على شاشة القفل."
 }
