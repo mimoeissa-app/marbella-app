@@ -1,7 +1,7 @@
 {
- "vc": 49,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc49.apk",
+ "vc": 50,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc50.apk",
  "size": 1114823,
- "sha256": "ea72a3104656c93469d7fec6d03d44a985bd9c74b01885ed9aa096bd336d39f3",
- "notes": "vc49: زر «إخفاء» على تنبيهات الرئيسية — «إخفاء اليوم» أو «إخفاء مؤقت»، والتنبيه يرجع لوحده."
+ "sha256": "e1468a5dd499f33e93896ef670709971fb9c26cbbed10677d76e060473a3efcf",
+ "notes": "vc50: إصلاح «إخفاء مؤقت» — الكارت يرجع أول ما التطبيق يرجع للمقدمة (هوم/سويتشر/شاشة)، مش بس أول تشغيل."
 }
