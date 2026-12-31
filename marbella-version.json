@@ -1,7 +1,7 @@
 {
- "vc": 47,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc47.apk",
+ "vc": 48,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc48.apk",
  "size": 1114823,
- "sha256": "72f9268faa7df2980db4fadeb3f4fd39644bb77088c1c8bd886cd454d94f1cf7",
- "notes": "vc47: الفتح بقفل الموبايل (الوش) بقى المسار الافتراضي، والبصمة احتياطي — زرار «افتح بالوش أو كود الموبايل» + «بصمة بس»، والتشخيص زي ما هو."
+ "sha256": "6be7dc28fb0c2c29dcff50949464d5253c02206a7b9bda304f9c353cd8eb5f0c",
+ "notes": "vc48: شاشة القفل رجعت بصمة + كود التطبيق. اتشال مسار قفل الموبايل والوش خالص، واتشالت سطور التشخيص — سطر واحد بس بيبان لو الفتح فشل."
 }
