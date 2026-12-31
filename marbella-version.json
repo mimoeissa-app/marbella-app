@@ -1,7 +1,7 @@
 {
- "vc": 46,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc46.apk",
+ "vc": 47,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc47.apk",
  "size": 1114823,
- "sha256": "27a14b2d91ab389019428d217442eea571e8e31b593f0e7fd1ee823a19aed576",
- "notes": "vc46: الفتح بالبصمة/الوجه — النداء التلقائي بقى بعد ما الشاشة تستقر (كان بيرجع 10 اتلغى)، محاولة إعادة واحدة، وزرار «فتح بقفل الموبايل» للوش، وتشخيص بيبان على شاشة القفل."
+ "sha256": "72f9268faa7df2980db4fadeb3f4fd39644bb77088c1c8bd886cd454d94f1cf7",
+ "notes": "vc47: الفتح بقفل الموبايل (الوش) بقى المسار الافتراضي، والبصمة احتياطي — زرار «افتح بالوش أو كود الموبايل» + «بصمة بس»، والتشخيص زي ما هو."
 }
