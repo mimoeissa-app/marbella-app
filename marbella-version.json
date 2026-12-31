@@ -1,7 +1,7 @@
 {
- "vc": 48,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc48.apk",
+ "vc": 49,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc49.apk",
  "size": 1114823,
- "sha256": "6be7dc28fb0c2c29dcff50949464d5253c02206a7b9bda304f9c353cd8eb5f0c",
- "notes": "vc48: شاشة القفل رجعت بصمة + كود التطبيق. اتشال مسار قفل الموبايل والوش خالص، واتشالت سطور التشخيص — سطر واحد بس بيبان لو الفتح فشل."
+ "sha256": "ea72a3104656c93469d7fec6d03d44a985bd9c74b01885ed9aa096bd336d39f3",
+ "notes": "vc49: زر «إخفاء» على تنبيهات الرئيسية — «إخفاء اليوم» أو «إخفاء مؤقت»، والتنبيه يرجع لوحده."
 }
