@@ -1,7 +1,7 @@
 {
- "vc": 43,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc43.apk",
+ "vc": 44,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc44.apk",
  "size": 1110727,
- "sha256": "80cd6a13cdd624f08b4bec50a6b368913fe521780d59c5e95e882b54a291e5af",
- "notes": "vc43: فاتورة في يوم مقفول بتحدّث التقفيل المحفوظ معاها، وحذف صنف عليه حركة أو فاتورة مرفوض (أرشفة بدلها)، والاستيراد بقى يفحص الملف ويرفض الأرقام الغلط بشاشة أسباب، والكمية أقل من صفر ليها رسالة واضحة، والدليل فيه قسم الخزنة والمطابقة وقسم الفريق."
+ "sha256": "411b406128680aa4d01f08c3d1c30148c747502fbdb89b93772bcdc554937dbe",
+ "notes": "vc44: زي vc43 بالظبط + رجوع فئات عدّ الفلوس زي ما كانت (٢٠٠،١٠٠،٥٠،٢٠،١٠،٥،١) — مفيش فئة أقل من الجنيه."
 }
