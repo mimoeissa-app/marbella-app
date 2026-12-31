@@ -1,7 +1,7 @@
 {
- "vc": 39,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc39.apk",
+ "vc": 40,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc40.apk",
  "size": 1094205,
- "sha256": "dc5a6fa4775dc4a8232d8f4f7f5f1cd6c3586ee8f412ac7a0a7699d44c4f8aad",
- "notes": "الرئيسية: 5 تايلز فوق + إخفاء تنبيه الأسعار لليوم + شيل كارت النواقص + اسم العميل يفتح ملفه"
+ "sha256": "8d8f09986effe88909eb1ebb3d080452f34605ab008f8ecd98751bb70928ff51",
+ "notes": "vc40: شريط بحث ثابت فوق في كل الشاشات — تكتب أي جزء من اسم العميل أو موبايله، أو اسم الصنف أو كوده، أو رقم فاتورة، والنتايج تظهر تحت الشريط وجنب كل واحدة نوعها، وتدوس عليها تفتح على طول. Enter بيفتح أول نتيجة وEsc بيقفل. ومعاه قسم جديد في الدليل «البحث السريع في كل الشاشات»."
 }
