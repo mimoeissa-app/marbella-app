@@ -1,7 +1,7 @@
 {
- "vc": 44,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc44.apk",
- "size": 1110727,
- "sha256": "411b406128680aa4d01f08c3d1c30148c747502fbdb89b93772bcdc554937dbe",
- "notes": "vc44: زي vc43 بالظبط + رجوع فئات عدّ الفلوس زي ما كانت (٢٠٠،١٠٠،٥٠،٢٠،١٠،٥،١) — مفيش فئة أقل من الجنيه."
+ "vc": 45,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc45.apk",
+ "size": 1114823,
+ "sha256": "fc22fb550ba1fa602c9cc5a0103fdbaa90b8d121ac854155903681501852b1d3",
+ "notes": "vc45: إصلاح عطل تصدير ملف التطبيق (DEV_CODE) + الفتح بالوجه/البصمة بقى بيقول سبب الفشل لو حصل + إذن البصمة في المانيفست."
 }
