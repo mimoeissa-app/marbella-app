@@ -1,7 +1,7 @@
 {
- "vc": 52,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc52.apk",
+ "vc": 53,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc53.apk",
  "size": 1131183,
- "sha256": "9a68dffede693be5c2a2bf6bc9e77d1a5252db8f37f75d9c7c17a02aac66fd48",
- "notes": "vc52: تفعيل بكود موقّع على رقم الجهاز (المفتاح العام جوه التطبيق، والطريقة القديمة اتشالت) + QR لرقم الجهاز في شاشة التفعيل + مسح الكود من صورة بدون صلاحية كاميرا + زرار تحديث في الهيدر + الأكواد القديمة السارية بتفضل شغالة لحد ما مدتها تخلص."
+ "sha256": "25dcb6813ad5b5ee284bd4c9e57ff22391979958c0b4dda5ae6b4cd88c25d39c",
+ "notes": "vc53: زرار التحديث اتشال من صف الاختصارات في الرئيسية — التحديث بقى في الهيدر بس. و«الخزنة» بقت في الهيدر جنب الإعدادات (زرار ج) واتشالت من التايلز، فمفيش ازدواج."
 }
