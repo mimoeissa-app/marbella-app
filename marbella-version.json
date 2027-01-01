@@ -1,7 +1,7 @@
 {
- "vc": 54,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc54.apk",
+ "vc": 55,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc55.apk",
  "size": 1131183,
- "sha256": "7a5c042e5532e46faea2ca31a66c0642d52dff81ea7bb250e591859cddaf2420",
- "notes": "vc54: زرار «كتالوج الأسعار» في صف الاختصارات جنب العملاء (بيفتح نفس شاشة قائمة الأسعار) + أيقونة الخزنة الأصلية (صندوق كاش) في الهيدر + الخزنة اتشالت من التايلز + زرار التحديث في الهيدر بس."
+ "sha256": "047f077c418e726957bf6fc6e4bc700ff3cdddc54c35274a5c295c8d4b755b3b",
+ "notes": "vc55: شاشة العملاء من غير شريط «الرئيسية | العملاء | بحث» + زرار «إرسال كتالوج الأسعار» في ملف العميل (بصورة الكتالوج على واتساب رقم العميل، ولو مفيش رقم رسالة «مفيش رقم للعميل»)."
 }
