@@ -1,7 +1,7 @@
 {
- "vc": 50,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc50.apk",
- "size": 1114823,
- "sha256": "e1468a5dd499f33e93896ef670709971fb9c26cbbed10677d76e060473a3efcf",
- "notes": "vc50: إصلاح «إخفاء مؤقت» — الكارت يرجع أول ما التطبيق يرجع للمقدمة (هوم/سويتشر/شاشة)، مش بس أول تشغيل."
+ "vc": 52,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc52.apk",
+ "size": 1131183,
+ "sha256": "9a68dffede693be5c2a2bf6bc9e77d1a5252db8f37f75d9c7c17a02aac66fd48",
+ "notes": "vc52: تفعيل بكود موقّع على رقم الجهاز (المفتاح العام جوه التطبيق، والطريقة القديمة اتشالت) + QR لرقم الجهاز في شاشة التفعيل + مسح الكود من صورة بدون صلاحية كاميرا + زرار تحديث في الهيدر + الأكواد القديمة السارية بتفضل شغالة لحد ما مدتها تخلص."
 }
