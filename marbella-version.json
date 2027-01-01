@@ -1,7 +1,7 @@
 {
- "vc": 53,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc53.apk",
+ "vc": 54,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc54.apk",
  "size": 1131183,
- "sha256": "25dcb6813ad5b5ee284bd4c9e57ff22391979958c0b4dda5ae6b4cd88c25d39c",
- "notes": "vc53: زرار التحديث اتشال من صف الاختصارات في الرئيسية — التحديث بقى في الهيدر بس. و«الخزنة» بقت في الهيدر جنب الإعدادات (زرار ج) واتشالت من التايلز، فمفيش ازدواج."
+ "sha256": "17123b81ae260fe868db8a6476d8020c6086db6cbb8b8ec8bfe1de0c2c78692f",
+ "notes": "vc54: أيقونة الخزنة في الهيدر بقت نفس أيقونة الخزنة الأصلية (صندوق كاش) بدل حرف «ج»، و«الخزنة» في الهيدر جنب الإعدادات واتشالت من التايلز، وزرار التحديث في الهيدر بس (اتشال من صف الاختصارات)."
 }
