@@ -1,12 +1,12 @@
 {
- "vc": 64,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc64.apk",
+ "vc": 65,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc65.apk",
  "size": 1147567,
- "sha256": "299f90f2a03d2fde48fb52deeec064da72a096ef77e1f7548c472cbd29a8c8b4",
- "notes": "إصلاح «Cannot read properties of null (reading lines)» في الفاتورة التجريبية + حماية كل قراءات سطور الفاتورة. تحذير لو المبلغ المسلَّم أكبر من كاش الخزنة، وعرض «0.00 + زيادة مسلَّمة» بدل الرصيد السالب. جديد: سكشن «آخر ١٠ فواتير» تحت جدول الشهر في شاشة الفواتير، ونفسه في الرئيسية — التاريخ والعميل والرقم والإجمالي والحالة، والضغط يفتح الفاتورة.",
- "versionCode": 64,
- "versionName": "1.53",
- "name": "marbella-vc64.apk",
- "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc64.apk",
- "md5": "95d9fbc152eae62bcfc527298603bed1"
+ "sha256": "3ec12215b2449c424a73bf319d97976fb9f926bfc468e9aeac9d6cfa2d7bf048",
+ "notes": "قوايم الفواتير بقت من غير عمود «رقم الفاتورة»: «آخر ١٠ فواتير» في الرئيسية، وقايمة الشهر في تبويب الفواتير، وقايمة الفواتير التجريبية، وقايمة المرتجعات. الرقم فضل محفوظ جوه الفاتورة وبيطبع عليها. المساحة اتوزّعت على التاريخ والعميل والإجمالي والحالة، فالإجمالي بقى بيبان كامل بخانته العشرية زي 92,610.00، واسم العميل الطويل بينزل سطرين بدل ما يتقص.",
+ "versionCode": 65,
+ "versionName": "1.54",
+ "name": "marbella-vc65.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc65.apk",
+ "md5": "396bdc39aa4027756886940f26b66f55"
 }
