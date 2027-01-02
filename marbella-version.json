@@ -1,12 +1,12 @@
 {
- "vc": 65,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc65.apk",
+ "vc": 66,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc66.apk",
  "size": 1147567,
- "sha256": "3ec12215b2449c424a73bf319d97976fb9f926bfc468e9aeac9d6cfa2d7bf048",
- "notes": "قوايم الفواتير بقت من غير عمود «رقم الفاتورة»: «آخر ١٠ فواتير» في الرئيسية، وقايمة الشهر في تبويب الفواتير، وقايمة الفواتير التجريبية، وقايمة المرتجعات. الرقم فضل محفوظ جوه الفاتورة وبيطبع عليها. المساحة اتوزّعت على التاريخ والعميل والإجمالي والحالة، فالإجمالي بقى بيبان كامل بخانته العشرية زي 92,610.00، واسم العميل الطويل بينزل سطرين بدل ما يتقص.",
- "versionCode": 65,
- "versionName": "1.54",
- "name": "marbella-vc65.apk",
- "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc65.apk",
- "md5": "396bdc39aa4027756886940f26b66f55"
+ "sha256": "0a984507be1dae32130f5cb6a0b2722b74d8602858455175650293be2ba54687",
+ "notes": "أزرار قايمة «فواتير تجريبية» بقت في سطر لوحدها تحت التاريخ والعميل والإجمالي، بعرض الشاشة، و«إرسال نسخة للعميل» سطر كامل تحتهم — مفيش زرار بيطلع بره الشاشة على الموبايل الصغير، ولو المساحة ضيقة بيلتفوا سطرين. نفس الشكل في جدول «إذن استلام تجريبي». وخانة «الحالة» وسعت فتاج «اتحولت · رقم الفاتورة» بينزل سطرين جوه خانته.",
+ "versionCode": 66,
+ "versionName": "1.55",
+ "name": "marbella-vc66.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc66.apk",
+ "md5": "f70bae8f3354d362a182f3989d11debc"
 }
