@@ -1,12 +1,12 @@
 {
- "vc": 62,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc62.apk",
+ "vc": 63,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc63.apk",
  "size": 1147567,
- "sha256": "fc0822f1c5ea2d531369fdf30fbf45ba91f3b2a41591ad05926fba5248585b46",
- "notes": "إصلاح ثقب ضياع البيانات: لو مساحة البيانات طلعت فاضية (الـstorage اتمسح أو التطبيق اتقتل قبل أول حفظ) التطبيق مبقاش يبدأ بيانات فاضية ويكتبها فوق القديم. بقى يوقف الحفظ ويسأل «نرجّع آخر نسخة داخلية؟» — وأحدث نسخة بتترجع كاملة. الحفظ التلقائي والنسخة اليومية على الجهاز واقفين لحد ما تأكد، ومفيش نسخة فاضية بتتسجل في السجل. الجهاز الجديد بيفتح عادي ببياناته الجاهزة.",
- "versionCode": 62,
- "versionName": "1.51",
- "name": "marbella-vc62.apk",
- "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc62.apk",
- "md5": "b1789258ac5ae3814f2212b5223a2a93"
+ "sha256": "62f4f612aaa0795d9830c88a787cc863e28e7b9198640dfe8bf00494c59bfca5",
+ "notes": "إصلاح خطأ «Cannot access lg before initialization» في شاشة الخزنة والمطابقة (تسليم للشركة): المتغير كان بيتقري قبل تعريفه في نفس الفنكشن — اتظبط الترتيب. وفحصت الملف كله بحث عن نفس النمط: مفيش أي متغير تاني بيتقري قبل تعريفه في نفس المكان، وكل الشاشات اتفتحت بالبيانات الحقيقية من غير أي خطأ.",
+ "versionCode": 63,
+ "versionName": "1.52",
+ "name": "marbella-vc63.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc63.apk",
+ "md5": "d76c25f15391454555a1546a65972fd8"
 }
