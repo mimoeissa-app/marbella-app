@@ -1,12 +1,12 @@
 {
- "vc": 63,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc63.apk",
+ "vc": 64,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc64.apk",
  "size": 1147567,
- "sha256": "62f4f612aaa0795d9830c88a787cc863e28e7b9198640dfe8bf00494c59bfca5",
- "notes": "إصلاح خطأ «Cannot access lg before initialization» في شاشة الخزنة والمطابقة (تسليم للشركة): المتغير كان بيتقري قبل تعريفه في نفس الفنكشن — اتظبط الترتيب. وفحصت الملف كله بحث عن نفس النمط: مفيش أي متغير تاني بيتقري قبل تعريفه في نفس المكان، وكل الشاشات اتفتحت بالبيانات الحقيقية من غير أي خطأ.",
- "versionCode": 63,
- "versionName": "1.52",
- "name": "marbella-vc63.apk",
- "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc63.apk",
- "md5": "d76c25f15391454555a1546a65972fd8"
+ "sha256": "cd279481b663fd3e9627e760b53962efe0b6da562e18153ca607af3161168e94",
+ "notes": "إصلاح خطأ «Cannot read properties of null (reading lines)» في الفاتورة التجريبية: حساب الإجماليات وخطوط الفاتورة بقوا متوقفين على وجود مسودة، ومفيش أي قراءة لسطور الفاتورة من غير حماية — في التجريبية والعادية والتعديل والحفظ. كمان: الرصيد السالب في الخزنة بقى يظهر «0.00» مع «زيادة مسلَّمة»، وتحذير واضح لو المبلغ المسلَّم أكبر من الكاش اللي في الخزنة (تحذير مش منع). مراجعة كاملة على ٣٣ شاشة وكل المسارات بالبيانات الحقيقية: صفر استثناءات وصفر أخطاء.",
+ "versionCode": 64,
+ "versionName": "1.53",
+ "name": "marbella-vc64.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc64.apk",
+ "md5": "0504f3d6d31445cd0e636c366e8a9c50"
 }
