@@ -1,12 +1,12 @@
 {
- "vc": 61,
- "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc61.apk",
- "size": 1143471,
- "sha256": "037dc5e2bb09edab601635c1c4ef0ddd7d5e6b79a87b6e7f2b038839843f83b5",
- "notes": "النسخ الداخلية بقت ١٨٠ يوم (٦ شهور) بدل ٣١: بتتخزن في مساحة التطبيق (IndexedDB) وكل نسخة مضغوطة gzip — الضغط بيوفر حوالي ٧٥٪ من المساحة. الاسترجاع بيقرا النسخة المضغوطة والعادية، والاستيراد من ملف بينفع .json أو .gz. زرار «ابعت النسخة على الإيميل» في سجل الحفظ بيبعت الملف مرفق (نسخة الإيميل للأرشيف والاطلاع — الاسترجاع من التطبيق أو من ملف على الجهاز). تحرير المساحة: أي ملف على الجهاز اتبعت على الإيميل وعدّى عليه ٦ شهور بيتحرر بالأقدم الأول، وأحدث ٦ شهور واللي ما اتبعتش ما بيتلمسوش. سجل الحفظ بقى يوضّح عدد نسخ الجهاز وأقدم تاريخ والمساحة المستخدمة وعدد النسخ اللي اتبعتت على الإيميل.",
- "versionCode": 61,
- "versionName": "1.50",
- "name": "marbella-vc61.apk",
- "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc61.apk",
- "md5": "0376b1576dd977bfcf5fa1a02c508807"
+ "vc": 62,
+ "url": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc62.apk",
+ "size": 1147567,
+ "sha256": "fc0822f1c5ea2d531369fdf30fbf45ba91f3b2a41591ad05926fba5248585b46",
+ "notes": "إصلاح ثقب ضياع البيانات: لو مساحة البيانات طلعت فاضية (الـstorage اتمسح أو التطبيق اتقتل قبل أول حفظ) التطبيق مبقاش يبدأ بيانات فاضية ويكتبها فوق القديم. بقى يوقف الحفظ ويسأل «نرجّع آخر نسخة داخلية؟» — وأحدث نسخة بتترجع كاملة. الحفظ التلقائي والنسخة اليومية على الجهاز واقفين لحد ما تأكد، ومفيش نسخة فاضية بتتسجل في السجل. الجهاز الجديد بيفتح عادي ببياناته الجاهزة.",
+ "versionCode": 62,
+ "versionName": "1.51",
+ "name": "marbella-vc62.apk",
+ "apk": "https://raw.githubusercontent.com/mimoeissa-app/marbella-app/main/marbella-vc62.apk",
+ "md5": "b1789258ac5ae3814f2212b5223a2a93"
 }
